@@ -1,0 +1,3 @@
+[submodule "ptouch-print"]
+	path = ptouch-print
+	url = https://github.com/jrddunbr/ptouch-print
